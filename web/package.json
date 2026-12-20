@@ -140,7 +140,7 @@
     "remark-gfm": "^4.0.0",
     "remark-math": "^6.0.0",
     "scheduler": "^0.26.0",
-    "semver": "^7.6.3",
+    "semver": "^7.8.6",
     "server-only": "^0.0.1",
     "sharp": "^0.33.2",
     "shave": "^5.0.4",
